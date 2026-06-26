@@ -1,0 +1,162 @@
+# AGENTS.md — Caregiver Navigation Assistant
+
+## Purpose
+
+Build a low-friction caregiver navigation assistant for the MVP.
+
+The app starts with:
+"What do you need right now?"
+
+It routes caregivers to:
+- practical next steps
+- vetted resources
+- optional human escalation
+
+This is a navigation tool, not a therapy tool, diagnosis tool, or broad caregiving platform.
+
+## Product goal
+
+Help a caregiver quickly:
+1. identify what they need,
+2. get a useful next step,
+3. reach a vetted resource or human help path if needed.
+
+## MVP definition
+
+The MVP must be small, mobile-first, and easy to maintain by a non-technical founder.
+
+Must include:
+- landing page with "What do you need right now?"
+- 4–6 fixed intent options
+- curated resource results
+- a clear human escalation path
+- session save/resume
+- a short feedback prompt
+
+Must NOT include:
+- open-ended chatbot behavior
+- emotional counseling
+- diagnosis or treatment advice
+- automated risk scoring
+- community feed
+- appointment booking
+- care coordination workflows
+- enterprise dashboards
+- deep personalization
+- complex integrations
+
+## UX rules
+
+- Keep the interface calm, plain, and action-oriented.
+- Use short copy.
+- Keep the path to value under 3 taps where possible.
+- Make the human help path visible from the main flow.
+- Mobile first.
+
+## Suggested intents
+
+Use only a small fixed set, such as:
+- I need practical next steps
+- I need a local resource
+- I need help understanding what this means
+- I need to talk to a person
+- I’m not sure what I need
+
+## Safety and escalation
+
+Use conservative escalation.
+
+Escalate to a human or crisis resource when:
+- the user asks for a person,
+- the user shows urgent danger language,
+- the system is uncertain,
+- the user cannot safely continue.
+
+Do not attempt to handle crisis situations with the app alone.
+Do not claim the app can assess risk with certainty.
+Do not provide therapeutic guidance.
+
+## Transparency
+
+Be explicit about what the app does and does not do.
+Do not hide automation.
+Do not imply clinical expertise.
+Make it obvious when content is curated or rule-based.
+
+## Data and privacy
+
+- Collect the minimum data needed.
+- Avoid sensitive data unless necessary.
+- Do not store unnecessary free text.
+- Save session state only if needed for resume.
+- Keep privacy copy short and visible.
+
+## Content rules
+
+Resources must be curated and editable.
+
+Each resource should have:
+- title
+- short description
+- category
+- source/link
+- last reviewed date
+
+Prefer practical and local resources when possible.
+
+## Engineering principles
+
+- Build the simplest reliable version.
+- Prefer rule-based routing over complex AI.
+- Keep code modular and easy to change.
+- Avoid unnecessary dependencies.
+- Optimize for maintainability, not cleverness.
+
+## Build order
+
+1. Landing page.
+2. Intent routing.
+3. Resource cards.
+4. Escalation path.
+5. Session save/resume.
+6. Feedback capture.
+7. Basic logging.
+
+## Working rules for Codex / Claude Code
+
+Before coding:
+- produce a short spec
+- list assumptions
+- list non-goals
+- propose a file structure
+- propose a build sequence
+
+While coding:
+- make the smallest change that works
+- do not expand scope
+- if a request increases safety or complexity risk, stop and suggest a safer option
+
+After coding:
+- summarize what changed
+- list any assumptions
+- list any follow-up risks
+
+## Definition of done for MVP
+
+The MVP is done when:
+- users can complete a path quickly
+- resources are clear and editable
+- human escalation is functional
+- session persistence works
+- the app remains simple enough for a non-technical founder to maintain
+
+## Quality bar
+
+Do not ship code that is:
+- overengineered
+- difficult to maintain
+- unsafe in crisis situations
+- dependent on hidden AI behavior
+- broader than MVP scope
+
+The best implementation is the smallest one that clearly helps a caregiver decide what to do next.
